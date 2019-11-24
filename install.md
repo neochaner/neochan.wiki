@@ -13,7 +13,7 @@
 
 Пример установки Ubuntu18 :
 
-1. Устанавливаем необходимый софт
+######1. Устанавливаем необходимый софт
 ```
 apt-get update & upgrade
 apt-get install nginx git php-fpm php-mysql php-mbstring php-apcu php-memcached php-gd mysql-server memcached graphicsmagick gifsicle imagemagick ffmpeg exiftool
