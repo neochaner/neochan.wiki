@@ -26,11 +26,13 @@ apt-get install nginx git php-fpm php-mysql php-mbstring php-apcu php-memcached 
 apt-get install php
 ```
 
+
 ##### 2. Клонируем репозиторий
 ```
 mkdir /var/www/neochan
 git clone https://github.com/neochaner/neochan /var/www/neochan
 ```
+
 
 ##### 3. Создаём базу данных и пользователя
 
@@ -46,6 +48,7 @@ FLUSH PRIVILEGES;
 exit
 ```
 
+
 ##### 4. Перезапускаем службы
 ```
 service nginx restart
@@ -53,12 +56,15 @@ service mysql restart
 service php7.2-fpm restart
 ```
 
+
 ##### 5. Меняем права на папки
 ```
 chown -R www-data /var/www/neochan/*
 ```
 
+
 ##### 6. Настраиваем NGINX по своему вкусу
+
 
 ##### 7. Добавляем NGINX location
 ------------
@@ -74,6 +80,7 @@ location ~ ^/embed/ {
 php /var/www/neochan/install.php "/var/www/neochan" "neochan" "neo_user" "neo_pass"
 ```
 
+
 ##### 9. Генерация страниц
 ------------
 Статические страницы (claim.html, boards.html, index.html) нуждаются в постоянной пересборке, 
@@ -86,7 +93,8 @@ php /var/www/neochan/install.php "/var/www/neochan" "neochan" "neo_user" "neo_pa
 */5 * * * * cd /srv/http; /usr/bin/php /srv/http/index.php
 ```
 
-11. Меняем пароль по умолчанию
+
+##### 10. Меняем пароль по умолчанию
 
 Заходим по адресу https://site.com/mod.php
 
