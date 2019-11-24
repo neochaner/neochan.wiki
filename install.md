@@ -63,7 +63,7 @@ chown -R www-data /var/www/neochan/*
 ```
 
 
-##### 6. Настраиваем NGINX по своему вкусу
+##### 6. Настраиваем NGINX/chmod по своему вкусу
 
 
 ##### 7. Добавляем NGINX location
