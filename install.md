@@ -67,7 +67,7 @@ chown -R www-data /var/www/neochan/*
 
 
 ##### 7. Добавляем NGINX location
-------------
+
 ```
 location ~ ^/embed/ {
     rewrite ^/embed/([\w\d_-]+)/([\w\d_-]+).jpg$ /embed.php?service=$1&id=$2 last;
