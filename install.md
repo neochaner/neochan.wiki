@@ -11,9 +11,13 @@
 * MySQL / MariaDB
 * PHP >= 5.6 (mysql, mbstring, memcached, gd, bcmath)
 
-Пример установки Ubuntu18 :
 
-###### 1. Устанавливаем необходимый софт
+
+#### Пример установки Ubuntu18 :
+
+
+
+##### 1. Устанавливаем необходимый софт
 ```
 apt-get update & upgrade
 apt-get install nginx git php-fpm php-mysql php-mbstring php-apcu php-memcached php-gd mysql-server memcached graphicsmagick gifsicle imagemagick ffmpeg exiftool
