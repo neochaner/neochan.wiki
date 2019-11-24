@@ -36,8 +36,8 @@ git clone https://github.com/neochaner/neochan /var/www/neochan
 
 ##### 3. Создаём базу данных и пользователя
 
-neo_user - database username (измените на любое имя!) 
-neo_pass - database password (измените на любой пароль!)
+###### neo_user - database username (измените на любое имя!) 
+###### neo_pass - database password (измените на любой пароль!)
 
 ```
 mysql
