@@ -13,6 +13,8 @@
 
 
 
+
+
 #### Пример установки Ubuntu18 :
 
 
@@ -24,15 +26,17 @@ apt-get install nginx git php-fpm php-mysql php-mbstring php-apcu php-memcached 
 apt-get install php
 ```
 
-2. Клонируем репозиторий
+##### 2. Клонируем репозиторий
 ```
 mkdir /var/www/neochan
 git clone https://github.com/neochaner/neochan /var/www/neochan
 ```
 
-3. Создаём базу данных и пользователя
+##### 3. Создаём базу данных и пользователя
+
 neo_user - database username (измените на любое имя!) 
 neo_pass - database password (измените на любой пароль!)
+
 ```
 mysql
 CREATE DATABASE neochan;
@@ -42,21 +46,21 @@ FLUSH PRIVILEGES;
 exit
 ```
 
-5. Перезапускаем службы
+##### 4. Перезапускаем службы
 ```
 service nginx restart
 service mysql restart
 service php7.2-fpm restart
 ```
 
-6. Меняем права на папки
+##### 5. Меняем права на папки
 ```
 chown -R www-data /var/www/neochan/*
 ```
 
-7. Настраиваем NGINX по своему вкусу
+##### 6. Настраиваем NGINX по своему вкусу
 
-8. Добавляем NGINX location
+##### 7. Добавляем NGINX location
 ------------
 ```
 location ~ ^/embed/ {
@@ -65,12 +69,12 @@ location ~ ^/embed/ {
 ```
 
 
-9. Настраиваем чан (после окончания будет создана доска /b)
+##### 8. Настраиваем чан (после окончания будет создана доска /b)
 ```
 php /var/www/neochan/install.php "/var/www/neochan" "neochan" "neo_user" "neo_pass"
 ```
 
-10. Генерация страниц
+##### 9. Генерация страниц
 ------------
 Статические страницы (claim.html, boards.html, index.html) нуждаются в постоянной пересборке, 
 поэтому необходимо добавить эти задачи в crontab 
