@@ -19,7 +19,7 @@
 ##### 1. Устанавливаем необходимый софт
 ```
 apt-get update & upgrade
-apt-get install nginx git php-fpm php-mysql php-mbstring php-apcu php-memcached php-gd mysql-server memcached graphicsmagick gifsicle imagemagick ffmpeg exiftool
+apt-get install nginx git php-fpm php-mysql php-mbstring php-apcu php-memcached php-gd php-bcmath mysql-server memcached graphicsmagick gifsicle imagemagick ffmpeg exiftool
 apt-get install php
 ```
 
