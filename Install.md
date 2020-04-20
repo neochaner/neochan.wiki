@@ -51,7 +51,7 @@ chown -R www-data /var/www/neochan/*
 */1 * * * * cd /var/www/neochan; php /var/www/neochan/cron.php
 ```
 
-##### 7. Apply database login/password (после окончания будет создана доска /b)
+##### 7. Apply database login/password to config
 ```
 php /var/www/neochan/install.php "/var/www/neochan" "neochan" "neo_user" "neo_pass"
 ```
@@ -59,12 +59,12 @@ php /var/www/neochan/install.php "/var/www/neochan" "neochan" "neo_user" "neo_pa
 
 ##### 8. Change default password
 
-Open browser:  https://site.com/mod.php?/
-
+- Open browser:  https://site.com/mod.php?/
+```
 login 		- admin
 password 	- password
-
-Change default password
+```
+After login **change default password!**
 
 
 
