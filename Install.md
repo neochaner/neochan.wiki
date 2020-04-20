@@ -64,7 +64,7 @@ php /var/www/neochan/install.php "/var/www/neochan" "neochan" "neo_user" "neo_pa
 login 		- admin
 password 	- password
 ```
-After login **change default password!**
+After login - **change default password!**
 
 
 
