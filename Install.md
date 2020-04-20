@@ -1,8 +1,5 @@
-Installation process
+Example for Ubuntu18 :
 -----------
-
-
-#### Example for Ubuntu18 :
 
 
 ##### 1. Update and install software
