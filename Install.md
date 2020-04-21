@@ -36,7 +36,7 @@ exit
 ```
 service nginx restart
 service mysql restart
-service php7.2-fpm restart
+service php-fpm restart
 ```
 
 
