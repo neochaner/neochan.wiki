@@ -1,7 +1,7 @@
 ### For beginners, I have prepared a script that will do everything for you.
 
 1. Create **NEW** vps with Ubuntu18
-2. Copy and execute this command: 
+2. Execute this command as root
 
 ```code
 bash <(wget -qO- https://raw.githubusercontent.com/neochaner/neochan/master/static/docs/autoinstall.sh)
