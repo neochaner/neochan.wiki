@@ -29,7 +29,7 @@ ________________________________________________
 
 
 ### КАТАЛОГ
-[/{BOARD_NAME}/catalog.json](https://neochan.net/{BOARD_NAME}/catalog.json)
+[/{BOARD_NAME}/catalog.json](https://neochan.net/kpop/catalog.json)
 
 
 
