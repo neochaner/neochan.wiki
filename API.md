@@ -8,7 +8,7 @@
 ________________________________________________
 
 
-### СПИСОК ДОСОК
+### СПИСОК ВСЕХ ДОСОК
 [/boards.json](https://neochan.net/boards.json)
 
 
@@ -24,7 +24,7 @@ ________________________________________________
 [/{BOARD_NAME}/{THREAD_ID}.json](https://neochan.net/kpop/298585.json)
 
 
-### BOARD PAGINATION
+### СТРАНИЦА В РАЗДЕЛЕ
 [/{BOARD_NAME}/{PAGE_NUMBER}.json](https://neochan.net/kpop/0.json)
 
 
